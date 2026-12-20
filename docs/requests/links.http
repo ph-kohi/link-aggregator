@@ -1,0 +1,37 @@
+@baseUrl = http://localhost:8081/api/links
+
+### Criar link
+POST {{baseUrl}}
+Content-Type: application/json
+
+{
+  "url": "https://spring.io",
+  "title": "Spring",
+  "description": "Site oficial do Spring"
+}
+
+### Listar links
+GET {{baseUrl}}
+
+### Buscar por id
+GET {{baseUrl}}/999
+
+### Atualizar
+PUT {{baseUrl}}/4
+Content-Type: application/json
+
+{
+  "url": "https://spring.io/projects/spring-boot",
+  "title": "Spring Boot"
+}
+
+### Deletar
+DELETE {{baseUrl}}/4
+
+### Erro de validação (url inválida)
+POST {{baseUrl}}
+Content-Type: application/json
+
+{
+  "url": "isso-nao-e-url"
+}
