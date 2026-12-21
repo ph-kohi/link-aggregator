@@ -145,5 +145,5 @@ Decisões de projeto:
 
 ## Autor
 
-Desenvolvido por **Phelipe Oliveira* como projeto de estudo e portfólio.
+Desenvolvido por **Phelipe Oliveira** como projeto de estudo e portfólio.
 [GitHub](https://github.com/ph-kohi) · [LinkedIn](https://www.linkedin.com/in/phelipeob)
