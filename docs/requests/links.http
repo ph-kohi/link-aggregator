@@ -26,7 +26,7 @@ Content-Type: application/json
 }
 
 ### Deletar
-DELETE {{baseUrl}}/4
+DELETE {{baseUrl}}/999
 
 ### Erro de validação (url inválida)
 POST {{baseUrl}}
